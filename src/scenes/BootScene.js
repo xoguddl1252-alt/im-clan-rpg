@@ -19,9 +19,15 @@ export class BootScene extends Phaser.Scene {
       });
     });
 
+    for (let i = 0; i < 4; i++) {
+      this.load.image(`skill_${i}`, `./assets/ui/skill_${i}.png`);
+    }
+
+    const portraits = ['taemaek', 'ansoorin', 'juminhyu', 'leejeung', 'kimgeom'];
+    portraits.forEach(p => this.load.image(`portrait_${p}`, `./assets/portraits/portrait_${p}.jpg`));
+
     this.load.image('cg_rainy_mountain_map', './assets/cutscenes/cg_rainy_mountain_map.jpg');
     this.load.image('cg_crimson_lightning_betrayal', './assets/cutscenes/cg_crimson_lightning_betrayal.jpg');
-    this.load.image('portrait_taemaek', './assets/portraits/portrait_taemaek.jpg');
     this.load.json('mapsData', './data/maps.json');
     this.load.json('realmsData', './data/realms.json');
   }

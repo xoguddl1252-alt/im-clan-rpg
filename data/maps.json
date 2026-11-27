@@ -1,127 +1,145 @@
 {
   "im_bedroom": {
-    "name": "서막 · 임태맥 침실 (기상)",
+    "name": "서막 · 임태맥 침실",
+    "chapterHint": "1장: 집사장과 대화 후 햇빛 비치는 방문(우측)으로 나가기",
     "width": 1600,
     "height": 900,
     "bgKey": "bg_im_bedroom",
-    "walkableBounds": { "x": 180, "y": 420, "w": 1240, "h": 380 },
+    "walkableBounds": { "x": 500, "y": 460, "w": 840, "h": 360 },
+    "introEvent": {
+      "speaker": "집사장",
+      "text": "도련님! 드디어 눈을 뜨셨습니까! 사흘 밤낮을 앓으셔서 얼마나 놀랐는지 모릅니다. 내원에서 의황 이제응 공자와 수훤 안수린 소저께서 문안을 기다리십니다. 침상 옆 약초 주머니를 챙기시고 방문으로 나가보시지요!"
+    },
     "portals": [
-      { "label": "임씨세가 내원", "target": "im_courtyard", "x": 1350, "y": 620, "spawnX": 280, "spawnY": 540 }
+      { "label": "내원으로 나가기", "target": "im_courtyard", "x": 1120, "y": 470, "spawnX": 1080, "spawnY": 520 }
     ],
     "npcs": [
-      { "id": "butler", "name": "집사장", "spriteKey": "butler", "x": 980, "y": 580, "line": "도련님, 정신이 드셨습니까! 밖에서 의황 이제응 공자와 수훤 안수린 소저가 문안을 기다리십니다." }
+      { "id": "butler", "name": "집사장", "spriteKey": "butler", "x": 930, "y": 570, "line": "도련님, 안색이 전과 달리 서늘하면서도 깊어지셨습니다. 내원에 손님들이 와 계시니 얼른 나가보시지요." }
     ],
     "interactables": [
-      { "id": "bed_pillow", "label": "회귀의 침상", "x": 420, "y": 560, "reward": "HP 100% 회복", "line": "전생의 기억이 선명하다… 아직 3년이나 남았어. 이번 생엔 억울하게 죽지 않는다!" },
-      { "id": "simmani_diary", "label": "낡은 약초 주머니", "x": 740, "y": 500, "reward": "초급 회귀단 +1", "line": "베개 밑에 숨겨둔 심마니 시절의 버릇… 손이 먼저 약초 향을 기억하고 있군." }
+      { "id": "bed_pillow", "label": "회귀의 침상", "x": 470, "y": 550, "reward": "HP/SP 100% 회복", "heal": true, "line": "전생의 기억이 선명하다… 아직 3년이나 남았다. 이번 생엔 억울하게 죽지 않는다!" },
+      { "id": "simmani_diary", "label": "장롱 위 약초 주머니", "x": 600, "y": 395, "reward": "회복약 +1 · 은전 +50", "potions": 1, "gold": 50, "line": "심마니 시절 버릇대로 챙겨둔 낡은 약초 주머니. 손이 먼저 약초 향을 기억하고 있군." },
+      { "id": "sword_rack", "label": "임씨세가 무구 거치대", "x": 1320, "y": 600, "reward": "EXP +30", "exp": 30, "line": "아직 청명검을 만나기 전이지만, 손끝에 전생의 검감(劍感)이 살아난다." }
     ]
   },
   "im_courtyard": {
     "name": "제1장 · 안향 임씨세가 내원",
+    "chapterHint": "1장: 안수린·이제응과 대화 후 우측 하단 돌계단(폐관 동굴)으로!",
     "width": 1600,
     "height": 900,
     "bgKey": "bg_im_courtyard",
-    "walkableBounds": { "x": 180, "y": 320, "w": 1240, "h": 480 },
+    "walkableBounds": { "x": 340, "y": 360, "w": 1020, "h": 440 },
+    "introEvent": {
+      "speaker": "안수린 & 하추빙",
+      "portrait": "portrait_ansoorin",
+      "text": "임태맥 공자님? 엥? 사흘 앓고 나더니 눈빛이 완전히 다른 사람 같네요! 아무튼 요즘 안향 외곽에 사파의 수상한 영약이 돈다니까 조심하세요. 후산 폐관 동굴 쪽 기운도 이상하던데…"
+    },
     "portals": [
-      { "label": "침실", "target": "im_bedroom", "x": 220, "y": 540, "spawnX": 1260, "spawnY": 620 },
-      { "label": "후산 폐관 동굴", "target": "secret_cave", "x": 420, "y": 360, "spawnX": 1320, "spawnY": 620 },
-      { "label": "흑풍 산길", "target": "heukpung_mountain", "x": 1380, "y": 560, "spawnX": 260, "spawnY": 620 }
+      { "label": "침실", "target": "im_bedroom", "x": 1120, "y": 470, "spawnX": 1050, "spawnY": 530 },
+      { "label": "후산 폐관 동굴", "target": "secret_cave", "x": 1330, "y": 780, "spawnX": 1100, "spawnY": 380 },
+      { "label": "흑풍 산길", "target": "heukpung_mountain", "x": 420, "y": 700, "spawnX": 560, "spawnY": 530 }
     ],
     "npcs": [
-      { "id": "ansoorin", "name": "안수린 & 하추빙", "spriteKey": "ansoorin", "x": 620, "y": 540, "line": "임태맥 공자님? 엥? 눈빛이 왜 이렇게 진지해지셨어요? (하추빙이 하늘색 도포 소매를 펄럭이며 쫑알거린다!)" },
-      { "id": "leejeung", "name": "이제응", "spriteKey": "leejeung", "x": 820, "y": 500, "line": "…례. 무릎 때문에 단근경(헬스) 살살만 하고, 대신 오단백환이랑 밥은 세 그릇씩 먹었습니다. 대장님 말씀은 법이니까 몸 챙겨라." },
-      { "id": "kimgeom", "name": "김검 & 김동식", "spriteKey": "kimgeom", "x": 1020, "y": 560, "line": "…태맥아, 동식이 털 빗겨주는 중이니 방해하지 마라. 부적 하나 그려줄까?" },
-      { "id": "kimseungyeok", "name": "김승역", "spriteKey": "kimseungyeok", "x": 1160, "y": 480, "line": "갑작스러운 변화는 딱 질색이지만… 천하방 일인자의 방패가 필요하면 말해." },
-      { "id": "kimjaeheon", "name": "김재헌", "spriteKey": "kimjaeheon", "x": 1220, "y": 640, "line": "형! 오늘부터 진짜 다이어트예요! …아, 근데 내원 매화떡 딱 하나만 먹고요." }
+      { "id": "ansoorin", "name": "안수린 & 하추빙", "spriteKey": "ansoorin", "portraitKey": "portrait_ansoorin", "x": 640, "y": 540, "line": "엥? 왜 자꾸 하추빙을 빤히 쳐다보세요? 무협 도포 맞춰 입으니까 귀엽죠?" },
+      { "id": "leejeung", "name": "이제응", "spriteKey": "leejeung", "portraitKey": "portrait_leejeung", "x": 820, "y": 500, "line": "…례. 무릎 때문에 단근경(헬스) 살살만 하고, 대신 오단백환이랑 밥은 세 그릇씩 먹었습니다. 대장님 말씀은 법이니까 몸 챙겨라." },
+      { "id": "kimgeom", "name": "김검 & 김동식", "spriteKey": "kimgeom", "portraitKey": "portrait_kimgeom", "x": 960, "y": 620, "line": "…태맥아, 동식이 털 빗겨주는 중이니 조용히 해라. 부적 하나 그려줄까?" },
+      { "id": "kimseungyeok", "name": "김승역", "spriteKey": "kimseungyeok", "x": 1080, "y": 590, "line": "갑작스러운 변화는 딱 질색이지만… 천하방 일인자의 방패가 필요하면 말해." },
+      { "id": "kimjaeheon", "name": "김재헌", "spriteKey": "kimjaeheon", "x": 760, "y": 650, "line": "형! 오늘부터 진짜 다이어트예요! …아, 근데 내원 매화떡 딱 하나만 먹고요." }
     ],
     "interactables": [
-      { "id": "plaque_im", "label": "임씨세가 가훈 현판", "x": 800, "y": 360, "reward": "내공 경험치 +30", "line": "『정정당당(正正堂堂)』… 그럴듯한 글귀 뒤에 숨은 숙부 임광의 장부를 반드시 파헤친다." },
-      { "id": "stone_mortar", "label": "약초 돌절구", "x": 500, "y": 660, "reward": "회복약 +1", "line": "누군가 밤새 영약을 빻은 흔적이 남아있다. 사파 영약의 독한 냄새가 난다!" }
+      { "id": "plaque_im", "label": "대청마루 가훈 현판", "x": 1080, "y": 390, "reward": "EXP +40", "exp": 40, "line": "『정정당당(正正堂堂)』… 그럴듯한 글귀 뒤에 숨은 숙부 임광의 장부를 반드시 파헤친다." },
+      { "id": "stone_mortar", "label": "장독대 약초 항아리", "x": 1170, "y": 535, "reward": "제련석 +1", "stones": 1, "line": "누군가 밤새 영약을 빻은 흔적이 남아있다. 사파 영약의 독한 냄새가 난다!" }
     ]
   },
   "secret_cave": {
     "name": "제1장 · 후산 폐관 동굴",
+    "chapterHint": "기연 해금: 고대 석비 & 수정 바위를 조사해 비급 무공을 습득하세요!",
     "width": 1600,
     "height": 900,
     "bgKey": "bg_secret_cave",
-    "walkableBounds": { "x": 200, "y": 400, "w": 1200, "h": 420 },
+    "walkableBounds": { "x": 260, "y": 310, "w": 1060, "h": 430 },
     "portals": [
-      { "label": "임씨세가 내원", "target": "im_courtyard", "x": 1360, "y": 620, "spawnX": 420, "spawnY": 420 }
+      { "label": "임씨세가 내원", "target": "im_courtyard", "x": 1150, "y": 325, "spawnX": 1240, "spawnY": 740 }
     ],
     "npcs": [],
     "interactables": [
-      { "id": "snow_ginseng", "label": "만년설삼 바위 틈", "x": 460, "y": 540, "reward": "경지 돌파 기운 +50", "line": "전생의 심마니 기억대로 바위 틈을 파내자 은은한 만년설삼 향기가 퍼져 나온다!" },
-      { "id": "cheongmyeong_altar", "label": "검령 '청명' 석대", "x": 820, "y": 480, "reward": "태맥십이식 공명!", "line": "석대 위의 청명검이 맑게 울리며 『태맥십이식』의 맥(脈)이 몸속으로 흘러든다." }
+      { "id": "snow_ginseng", "label": "청록 수정 만년설삼", "x": 660, "y": 335, "reward": "EXP +140 · [축맥보] 해금!", "exp": 140, "potions": 1, "unlockSkill": "축맥보", "line": "전생의 심마니 기억대로 수정 바위 틈을 파내자 만년설삼과 함께 『축맥보』 보법이 몸에 스며든다!" },
+      { "id": "cheongmyeong_altar", "label": "검령 '청명' 석비 제단", "x": 470, "y": 415, "reward": "제련석 +2 · [단맥일섬] 해금!", "stones": 2, "gold": 100, "unlockSkill": "단맥일섬", "line": "촛불 켜진 고대 석비 제단에서 『단맥일섬』 비급과 검령 청명의 공명이 깨어났다!" }
     ]
   },
   "heukpung_mountain": {
-    "name": "제2장 · 흑풍 산길",
+    "name": "제2~3장 · 흑풍 산길",
+    "chapterHint": "2장 보스: 녹림 호법 철완 격파 (청명검기 비급 해금!)",
     "width": 1920,
     "height": 1080,
     "bgKey": "bg_heukpung_mountain",
-    "walkableBounds": { "x": 180, "y": 440, "w": 1560, "h": 520 },
+    "walkableBounds": { "x": 280, "y": 460, "w": 1060, "h": 410 },
     "portals": [
-      { "label": "임씨세가 내원", "target": "im_courtyard", "x": 220, "y": 620, "spawnX": 1280, "spawnY": 560 },
-      { "label": "수훤 연무장", "target": "suhwon_arena", "x": 1680, "y": 620, "spawnX": 280, "spawnY": 620 }
+      { "label": "임씨세가 내원", "target": "im_courtyard", "x": 560, "y": 470, "spawnX": 460, "spawnY": 670 },
+      { "label": "수훤 연무장", "target": "suhwon_arena", "x": 340, "y": 840, "spawnX": 380, "spawnY": 710 }
     ],
     "npcs": [
-      { "id": "bandit", "name": "흑풍채 척후병", "spriteKey": "bandit", "x": 780, "y": 660, "enemy": true, "line": "크하하! 임씨세가 애송이가 제 발로 걸어 들어왔구나!" },
-      { "id": "cheolwan", "name": "녹림 호법 철완", "spriteKey": "cheolwan", "x": 1340, "y": 640, "enemy": true, "line": "우리에게 영약과 금괴를 댄 건… 정파 6대세가 높은 어르신들이라고!" }
+      { "id": "bandit_1", "name": "흑풍채 척후병", "spriteKey": "bandit", "x": 760, "y": 640, "enemy": true, "hp": 110, "atk": 14, "def": 4, "element": "earth", "exp": 45, "gold": 40, "stones": 1, "line": "크하하! 임씨세가 애송이가 제 발로 걸어 들어왔구나!" },
+      { "id": "bandit_2", "name": "흑풍채 약탈자", "spriteKey": "bandit", "x": 980, "y": 560, "enemy": true, "hp": 130, "atk": 16, "def": 5, "element": "earth", "exp": 55, "gold": 50, "stones": 1, "line": "내놓을 거 다 내놓고 꺼져라!" },
+      { "id": "cheolwan", "name": "[보스] 녹림 호법 철완", "spriteKey": "cheolwan", "x": 1200, "y": 640, "enemy": true, "isBoss": true, "nextChapter": 4, "unlockSkill": "청명검기", "hp": 320, "atk": 24, "def": 10, "element": "earth", "exp": 160, "gold": 180, "stones": 3, "line": "우리에게 영약과 금괴를 댄 건… 정파 6대세가 높은 어르신들이라고!" }
     ],
     "interactables": [
-      { "id": "rainy_stone", "label": "기연 지도 바위", "x": 540, "y": 560, "reward": "전생 각성 버프", "line": "전생에 '바닥에 있어서 주운 것뿐인데…!'라며 피를 토했던 바로 그 진흙 바위다." }
+      { "id": "rainy_stone", "label": "기연 지도 석판", "x": 1180, "y": 540, "reward": "EXP +60 · 제련석 +1", "exp": 60, "stones": 1, "line": "전생에 '바닥에 있어서 주운 것뿐인데…!'라며 피를 토했던 바로 그 돌바닥이다." }
     ]
   },
   "suhwon_arena": {
-    "name": "제4장 · 수훤 비무 연무장",
+    "name": "제4~7장 · 수훤 비무 연무장",
+    "chapterHint": "4장: 주민휴 비무 & 이스터에그 버프 후 우측 하단 계단(혈옥궁)으로",
     "width": 1600,
     "height": 900,
     "bgKey": "bg_suhwon_arena",
-    "walkableBounds": { "x": 180, "y": 380, "w": 1240, "h": 440 },
+    "walkableBounds": { "x": 280, "y": 360, "w": 1040, "h": 440 },
     "portals": [
-      { "label": "흑풍 산길", "target": "heukpung_mountain", "x": 220, "y": 620, "spawnX": 1580, "spawnY": 620 },
-      { "label": "혈옥궁", "target": "blood_palace", "x": 1380, "y": 620, "spawnX": 260, "spawnY": 620 }
+      { "label": "흑풍 산길", "target": "heukpung_mountain", "x": 330, "y": 765, "spawnX": 420, "spawnY": 780 },
+      { "label": "지하 혈옥궁", "target": "blood_palace", "x": 1270, "y": 765, "spawnX": 380, "spawnY": 700 }
     ],
     "npcs": [
-      { "id": "juminhyu", "name": "주민휴 (가재곡 불주먹)", "spriteKey": "juminhyu", "x": 920, "y": 560, "line": "어이, 임가놈! 일단 술부터 한 잔 들이켜고 곰방대 한 대 태운 다음 비무 롱/숏 가자고! 죽음으로 사죄하라!" }
+      { "id": "juminhyu", "name": "주민휴 (가재곡 불주먹)", "spriteKey": "juminhyu", "portraitKey": "portrait_juminhyu", "x": 800, "y": 540, "line": "어이, 임가놈! 일단 술부터 한 잔 들이켜고 곰방대 한 대 태운 다음 비무 롱/숏 가자고! 죽음으로 사죄하라!" }
     ],
     "interactables": [
-      { "id": "joo_liquor_jar", "label": "주민휴의 대왕 술독 & 곰방대", "x": 680, "y": 620, "reward": "공격력 +15% · 치명타 +10%", "line": "평탁 가재곡 특제 곡주와 연초 향이 진동한다. 취권 기운이 솟아오른다!" },
-      { "id": "lee_protein_pot", "label": "이제응의 오단백환 솥", "x": 1140, "y": 520, "reward": "최대 HP +15%", "line": "닭가슴살 백숙과 공깃밥 다섯 공기가 깔끔하게 비워진 흔적이 남아있다." }
+      { "id": "joo_liquor_jar", "label": "주민휴의 대왕 술독 & 곰방대", "x": 540, "y": 560, "reward": "은전 +120 · EXP +80", "gold": 120, "exp": 80, "line": "평탁 가재곡 특제 곡주와 연초 향이 진동한다. 취권 기운이 솟아오른다!" },
+      { "id": "lee_protein_pot", "label": "이제응의 오단백환 솥", "x": 1060, "y": 560, "reward": "회복약 +2 · HP 100% 회복", "potions": 2, "heal": true, "line": "닭가슴살 백숙과 공깃밥 다섯 공기가 깔끔하게 비워진 흔적이 남아있다." }
     ]
   },
   "blood_palace": {
-    "name": "제8장 · 지하 혈옥궁",
+    "name": "제8~9장 · 지하 혈옥궁",
+    "chapterHint": "8~9장 보스: 혐빈 & 흑막 임광 처단 후 옥좌 계단(대웅보전)으로",
     "width": 1600,
     "height": 900,
     "bgKey": "bg_blood_palace",
-    "walkableBounds": { "x": 180, "y": 400, "w": 1240, "h": 420 },
+    "walkableBounds": { "x": 280, "y": 400, "w": 1020, "h": 390 },
     "portals": [
-      { "label": "수훤 연무장", "target": "suhwon_arena", "x": 220, "y": 620, "spawnX": 1280, "spawnY": 620 },
-      { "label": "대웅보전", "target": "shaolin_hall", "x": 1380, "y": 620, "spawnX": 260, "spawnY": 620 }
+      { "label": "수훤 연무장", "target": "suhwon_arena", "x": 320, "y": 755, "spawnX": 1200, "spawnY": 720 },
+      { "label": "대웅보전", "target": "shaolin_hall", "x": 1140, "y": 440, "spawnX": 800, "spawnY": 720 }
     ],
     "npcs": [
-      { "id": "hyeombin", "name": "혈교 악당 혐빈", "spriteKey": "hyeombin", "x": 760, "y": 580, "enemy": true, "line": "크크큭… 주민휴 녀석의 사소한 약점까지 쥐고 흔들어 주마!" },
-      { "id": "imgwang", "name": "흑막 임광", "spriteKey": "imgwang", "x": 1140, "y": 540, "enemy": true, "line": "조카야… 전생의 심마니 주제에 감히 가주의 자리를 넘보느냐!" }
+      { "id": "hyeombin", "name": "[보스] 악당 혐빈", "spriteKey": "hyeombin", "x": 660, "y": 590, "enemy": true, "isBoss": true, "nextChapter": 9, "hp": 480, "atk": 34, "def": 16, "element": "fire", "exp": 220, "gold": 250, "stones": 4, "line": "크크큭… 주민휴 녀석의 사소한 약점까지 쥐고 흔들어 주마!" },
+      { "id": "imgwang", "name": "[보스] 흑막 임광", "spriteKey": "imgwang", "x": 960, "y": 540, "enemy": true, "isBoss": true, "nextChapter": 10, "hp": 680, "atk": 42, "def": 22, "element": "fire", "exp": 320, "gold": 400, "stones": 5, "line": "조카야… 전생의 심마니 주제에 감히 가주의 자리를 넘보느냐!" }
     ],
     "interactables": [
-      { "id": "blood_ledger", "label": "혈교 비밀 거래 장부", "x": 520, "y": 520, "reward": "흑막 증거 확보!", "line": "임광의 친필 서명과 6대세가 배신자 명단이 빼곡히 적혀 있다!" }
+      { "id": "blood_ledger", "label": "혈교 비밀 거래 장부", "x": 540, "y": 490, "reward": "제련석 +3 · EXP +100", "stones": 3, "exp": 100, "line": "임광의 친필 서명과 6대세가 배신자 명단이 빼곡히 적혀 있다!" }
     ]
   },
   "shaolin_hall": {
     "name": "제10장 · 소림사 대웅보전",
+    "chapterHint": "최종장: 천마 적천과의 결전",
     "width": 1600,
     "height": 900,
     "bgKey": "bg_shaolin_hall",
-    "walkableBounds": { "x": 180, "y": 400, "w": 1240, "h": 420 },
+    "walkableBounds": { "x": 260, "y": 380, "w": 1080, "h": 430 },
     "portals": [
-      { "label": "혈옥궁", "target": "blood_palace", "x": 220, "y": 620, "spawnX": 1280, "spawnY": 620 }
+      { "label": "혈옥궁", "target": "blood_palace", "x": 800, "y": 785, "spawnX": 1060, "spawnY": 480 }
     ],
     "npcs": [
-      { "id": "cheonma", "name": "천마 적천", "spriteKey": "cheonma", "x": 960, "y": 560, "enemy": true, "line": "어린 놈이… 나 역시 백 년째 태고 혈마를 막아왔을 뿐이다. 네 검의 무게를 보여라!" }
+      { "id": "cheonma", "name": "[최종보스] 천마 적천", "spriteKey": "cheonma", "x": 800, "y": 540, "enemy": true, "isBoss": true, "isFinal": true, "hp": 1100, "atk": 58, "def": 30, "element": "fire", "exp": 600, "gold": 1000, "stones": 10, "line": "어린 놈이… 나 역시 백 년째 태고 혈마를 막아왔을 뿐이다. 네 검의 무게를 보여라!" }
     ],
     "interactables": [
-      { "id": "ancient_stele", "label": "태고 봉인 비석", "x": 640, "y": 480, "reward": "진엔딩 단서 개방", "line": "『천마는 문지기요, 진짜 재앙은 지하의 붉은 핏줄이다』라는 고대 명문이 새겨져 있다." }
+      { "id": "ancient_stele", "label": "태고 봉인 대좌", "x": 800, "y": 410, "reward": "HP/SP 100% 회복 · EXP +150", "heal": true, "exp": 150, "line": "『천마는 문지기요, 진짜 재앙은 지하의 붉은 핏줄이다』라는 고대 명문이 새겨져 있다." }
     ]
   }
 }
